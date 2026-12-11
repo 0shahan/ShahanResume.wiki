@@ -1,0 +1,6 @@
+Welcome to the ShahanResume wiki!
+This is **Md. Shahan Shah<img width="4608" height="3456" alt="20211217_163628 E F" src="https://github.com/user-attachments/assets/9cdb6922-adae-421c-a49a-b7920dfcaef6" />
+
+Strategic, results-driven Senior Brand Designer & Creative Lead with 14+ years of progressive industry experience directing end-to-end brand development, corporate visual identity systems, retail and export packaging, multi-channel advertising campaigns, environmental signage, textile/apparel surface design, and high-volume commercial image post-production.
+
+Proven track record leading creative operations across premier manufacturing conglomerates and multi-sector corporate groups—including Younus Group, Walton Hi-Tech Industries Ltd., and Bashundhara Group—alongside global creative agencies serving 400+ international clients across the United States, United Kingdom, Europe, and the Middle East (supporting campaigns for global icons such as Unilever, Nike, Adidas, Gucci, Mango, Armani, and Dolce & Gabbana).
